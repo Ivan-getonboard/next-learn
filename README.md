@@ -6,6 +6,11 @@ This repository contains starter templates and final code for [Learn Next.js](ht
 - [Learn Basics and TypeScript](https://nextjs.org/learn-pages-router/basics/create-nextjs-app) ([demo](https://next-learn-starter.vercel.app))
 - [Learn SEO](https://nextjs.org/learn-pages-router/seo/introduction-to-seo) ([demo](https://next-seo-starter.vercel.app))
 
+## Prerequisites
+
+- Node.js >= 18.17.0
+- [pnpm](https://pnpm.io/) (this repo uses pnpm as its package manager)
+
 ## Contributions
 
 The code for the example apps you build using Next.js Learn live in this repository and we'd be grateful for your contributions.
